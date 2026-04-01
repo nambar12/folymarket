@@ -1,0 +1,12 @@
+{
+  "name": "folymarket",
+  "version": "1.0.0",
+  "description": "Family prediction market with fake money",
+  "scripts": {
+    "start": "bun src/index.ts",
+    "dev": "bun --watch src/index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.6.0"
+  }
+}
